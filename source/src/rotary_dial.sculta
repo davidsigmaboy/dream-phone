@@ -1,0 +1,3 @@
+dial = gear(24, m=0.0008, h=0.005, bore=0.004)
+center = cyl(0.002, 0.0015, segs=24, at=(0,0,0.005))
+rotary_dial = union([dial, center])

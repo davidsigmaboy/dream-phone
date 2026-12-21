@@ -1,0 +1,4 @@
+base = cyl(0.012, 0.004, segs=48)
+stick = cyl(0.002, 0.018, segs=24, at=(0,0,0.004))
+ball = sphere(0.0065, segs=32, at=(0,0,0.022))
+joystick = union([base, stick, ball])

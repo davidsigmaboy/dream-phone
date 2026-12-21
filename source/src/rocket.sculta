@@ -1,0 +1,6 @@
+body = cyl(0.007, 0.026, segs=32, at=(0,0,0.016))
+nose = cone(0.007, 0.0, 0.012, segs=32, at=(0,0,0.042))
+fin_a = box(0.002, 0.012, 0.008, at=(0,0.007,0.005))
+fin_b = box(0.002, 0.012, 0.008, at=(0,-0.007,0.005))
+nozzle = cone(0.0045, 0.0075, 0.006, segs=24, at=(0,0,0.0))
+rocket = union([body, nose, fin_a, fin_b, nozzle])

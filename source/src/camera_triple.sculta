@@ -1,0 +1,5 @@
+plate = box(0.034, 0.034, 0.003) | bevel(all, 0.0025)
+lens_a = cyl(0.0068, 0.004, segs=48, at=(-0.0075, 0.0075, 0.003))
+lens_b = cyl(0.0068, 0.004, segs=48, at=(0.0075, 0.0075, 0.003))
+lens_c = cyl(0.0068, 0.004, segs=48, at=(0.0, -0.0075, 0.003))
+camera_triple = union([plate, lens_a, lens_b, lens_c])

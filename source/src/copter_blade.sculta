@@ -1,0 +1,4 @@
+hub = cyl(0.003, 0.004, segs=24)
+blade = box(0.03, 0.005, 0.0015, at=(0.014,0,0.004)) | bevel(all, 0.0008)
+blades = blade | radial(3, axis=z)
+copter_blade = union([hub, blades])
